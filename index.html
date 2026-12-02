@@ -197,7 +197,6 @@ canvas{width:100%!important;display:block;}
 .tk-co{font-family:inherit;font-size:15px;font-weight:500;}
 .tk-logo{height:26px;width:26px;object-fit:contain;border-radius:5px;background:#fff;}
 .subtabs{display:flex;gap:0;border-bottom:1px solid var(--border);margin:0 0 14px;}.stab{background:none;border:none;border-bottom:2px solid transparent;margin-bottom:-1px;padding:9px 16px;font-family:inherit;font-size:13px;font-weight:600;color:var(--text3);cursor:pointer;}.stab:hover{color:var(--text);}.stab.on{color:var(--accent);border-bottom-color:var(--accent);}
-.fs-card{border-left:3px solid var(--accent);}.fs-head{font-family:'Source Serif 4',Georgia,serif;font-size:21px;line-height:1.3;color:var(--text);margin:2px 0 3px;}.fs-sub{font-size:11.5px;color:var(--text3);margin-bottom:12px;}.fs-list{margin:0 0 10px 18px;font-size:13.5px;line-height:1.6;color:var(--text2);}.fs-list li{margin-bottom:5px;}.fs-tight{list-style:none;margin-left:0;}.fs-tight li{margin-bottom:6px;}.fs-tight b{color:var(--text);font-weight:600;}.fs-t{font-size:11px;color:var(--text3);white-space:nowrap;}.fs-p{font-size:13.5px;line-height:1.6;color:var(--text2);margin-bottom:8px;}.fs-note{font-size:12px;color:var(--text2);background:var(--surface2);border-radius:4px;padding:7px 11px;margin-bottom:8px;}.fs-foot{font-size:11px;color:var(--text3);margin-top:6px;}
 .px-wrap{margin-left:auto;text-align:right;}.px-now{font-size:20px;font-weight:600;font-variant-numeric:tabular-nums;}.px-chg{font-size:13px;font-weight:500;margin-left:4px;}.px-chg.pos{color:var(--green);}.px-chg.neg{color:var(--red);}.px-time{font-size:11px;color:var(--text3);margin-top:1px;}
 .tk-meta{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-top:5px;}
 .mpill{font-family:inherit;font-size:10px;background:var(--surface2);border:1px solid var(--border);border-radius:12px;padding:2px 10px;color:var(--text2);}
@@ -399,7 +398,7 @@ canvas{width:100%!important;display:block;}
 /* ── Clean layout (v-clean): no boxes; whitespace + hairline rules ───────────── */
 .card,.cbox{background:transparent !important;box-shadow:none !important;border-radius:0 !important;border:none !important;padding:22px 0 6px !important;margin-bottom:10px !important;border-top:1px solid var(--border) !important;}
 .card-title{font-size:12px;letter-spacing:0.02em;color:var(--text3);font-weight:600;border-bottom:none;padding-bottom:0;margin-bottom:14px;}
-#sp-summary>.card:first-child,#sp-factors>.two-col:first-child>*,#sp-returns>.two-col:first-child>*,#s-fundamentals>.card:first-child{border-top:none !important;padding-top:10px !important;}
+#sp-filings>.card:first-child,#sp-factors>.two-col:first-child>*,#sp-returns>.two-col:first-child>*,#s-fundamentals>.card:first-child{border-top:none !important;padding-top:10px !important;}
 .two-col,.cgrid{gap:40px;}
 .two-col .card,.two-col .cbox,.cgrid .cbox{margin-bottom:0 !important;}
 .ctrl-row{background:transparent;box-shadow:none;border-radius:0;padding:4px 0 18px;margin-bottom:6px;border-bottom:1px solid var(--border);}
@@ -410,8 +409,6 @@ canvas{width:100%!important;display:block;}
 .empty{background:transparent;box-shadow:none;border-radius:0;border-top:1px solid var(--border);}
 .fund-grid{gap:0 36px;}
 .fund-card{background:transparent;border:none;border-radius:0;border-top:1px solid var(--border2);padding:16px 0 18px;}
-.fs-card{border-left:none !important;}
-.fs-head{font-size:24px;}
 .ftbl th{background:transparent;border-bottom:1px solid var(--border);}
 .intro-card{border:none;border-radius:0;border-top:1px solid var(--border);padding:20px 0 6px;}
 .intro-grid{gap:8px 48px;}
@@ -419,7 +416,6 @@ canvas{width:100%!important;display:block;}
 .key-card .api-input{background:#fff;}
 .demo-banner{border:none;border-left:3px solid var(--accent);border-radius:0;}
 .subtabs{margin-top:6px;}
-.fs-note{background:transparent;border-left:2px solid var(--border);border-radius:0;padding:2px 0 2px 12px;}
 .id-actions{display:flex;gap:8px;flex-shrink:0;}
 .pi-h{font-size:12px;font-weight:600;color:var(--text2);margin:2px 0 8px;}.pi-note{font-size:11px;color:var(--text3);font-weight:400;}.pi-p{font-size:13px;color:var(--text2);line-height:1.6;margin-bottom:14px;}.pi-ul{margin:0 0 4px 16px;}
 .pi-row{display:grid;grid-template-columns:150px 1fr 56px;gap:10px;align-items:center;padding:4px 0;border-bottom:1px solid var(--border2);font-size:12.5px;}.pi-l{color:var(--text2);}.pi-l.b{font-weight:600;color:var(--text);}.pi-bar{height:8px;}.pi-bar i{display:block;height:8px;border-radius:1px;opacity:.85;}.pi-v{text-align:right;font-variant-numeric:tabular-nums;}
@@ -552,7 +548,7 @@ canvas{width:100%!important;display:block;}
       </div>
       <div class="status-bar"><div class="sdot" id="s-dot"></div><span id="s-status">Enter a ticker and click Run</span></div>
       <div id="s-tickerBar" style="display:none"></div>
-      <div id="s-subtabs" class="subtabs" style="display:none"><button id="st-factors" class="stab on" onclick="setSubTab('factors')">Factor exposures</button><button id="st-returns" class="stab" onclick="setSubTab('returns')">Return distribution</button><button id="st-risk" class="stab" onclick="setSubTab('risk')">Risk</button><button id="st-valuation" class="stab" onclick="setSubTab('valuation')">Valuation</button><button id="st-summary" class="stab" onclick="setSubTab('summary')">Summary</button></div>
+      <div id="s-subtabs" class="subtabs" style="display:none"><button id="st-factors" class="stab on" onclick="setSubTab('factors')">Factor exposures</button><button id="st-returns" class="stab" onclick="setSubTab('returns')">Return distribution</button><button id="st-risk" class="stab" onclick="setSubTab('risk')">Risk</button><button id="st-valuation" class="stab" onclick="setSubTab('valuation')">Valuation</button><button id="st-summary" class="stab" onclick="setSubTab('summary')">Filings</button></div>
       <div id="s-valpage" style="display:none"><div id="s-fundamentals" style="display:none"></div><div id="s-val-empty" class="empty" style="display:none">Valuation data isn't available for this ticker.</div></div>
       <div id="s-output"><div class="empty">Enter ticker and run<br><div class="small">Get free API key at twelvedata.com/register</div></div></div>
     </div>
@@ -15319,9 +15315,9 @@ const SKOPE_API='https://zgsenoktxhovmwpwiesi.supabase.co/functions/v1';
 const P_FLABEL={'Mkt-RF':'Market',SMB:'Size (SMB)',HML:'Value (HML)',RMW:'Profitability (RMW)',CMA:'Investment (CMA)',MOM:'Momentum (MOM)',QMJ:'Quality (QMJ)',BAB:'Low-beta (BAB)'};
 function riskSentence(P){
   const B=P.bBeta,bn=P.bench,f1=v=>Math.abs(v).toFixed(1);
-  if(!B)return`Not enough overlapping history with ${bn} to measure sensitivity.`;
+  if(!B)return`Beta vs ${bn}: —`;
   const lo=B.b-1.96*B.se,hi=B.b+1.96*B.se;
-  return`Beta vs ${bn} <b>${B.b.toFixed(2)}</b> (95% range ${lo.toFixed(2)} to ${hi.toFixed(2)}). On average, a 10% fall in ${bn} has gone with a <b>${f1(lo*10)}% to ${f1(hi*10)}%</b> fall here. Single episodes can differ: ${bn} explains ${(B.r2*100).toFixed(0)}% of this portfolio's moves.`;
+  return`Beta vs ${bn} <b>${B.b.toFixed(2)}</b> (95% CI ${lo.toFixed(2)} to ${hi.toFixed(2)}) · R² <b>${(B.r2*100).toFixed(0)}%</b>`;
 }
 // ── Risk ─────────────────────────────────────────────────────────────────────
 // Risk contribution by holding (portfolios), rolling factor exposures, and how it has behaved when the market fell.
@@ -15428,14 +15424,14 @@ function portInsightsHTML(P){
   const prev=hist[hk],chg=[];
   if(prev){fn.forEach((n,i)=>{const p=prev.b[i];if(p!=null&&Math.abs(r.betas[i]-p)>=0.1)chg.push(`${P_FLABEL[n]||n} exposure ${r.betas[i]>p?'rose':'fell'} from ${p.toFixed(2)} to ${r.betas[i].toFixed(2)}`);});}
   try{hist[hk]={b:r.betas,d:new Date().toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})};localStorage.setItem(key,JSON.stringify(hist));}catch(e){}
-  const drift=!prev?`First run of this portfolio in this browser. Next time, Skope will show what changed.`:chg.length?`<ul class="pi-ul">${chg.map(c=>`<li>${c}</li>`).join('')}</ul><span class="pi-note">Since ${prev.d}.</span>`:`No meaningful change in exposures since ${prev.d}.`;
+  const drift=!prev?`—`:chg.length?`<ul class="pi-ul">${chg.map(c=>`<li>${c}</li>`).join('')}</ul><span class="pi-note">Since ${prev.d}.</span>`:`No change ≥ 0.10 since ${prev.d}.`;
   return `<div class="card"><div class="card-title">Portfolio insights · ${ML[model]}</div>
     <div class="two-col" style="margin-bottom:0">
       <div><div class="pi-h">Where your returns came from <span class="pi-note">(annualized, above cash)</span></div>${attrRows}
         <div class="pi-note" style="margin-top:6px">Each factor's beta × its average return over the period. Factors explain ${(r.r2*100).toFixed(0)}% of return variation.</div></div>
       <div><div class="pi-h">Risk</div><p class="pi-p">${riskSentence(P)}</p>
         <div class="pi-h">Concentration</div><p class="pi-p">Largest holding <b>${(ws[0]*100).toFixed(1)}%</b> · top 3 <b>${(ws.slice(0,3).reduce((s,x)=>s+x,0)*100).toFixed(1)}%</b> · effectively <b>${effN.toFixed(1)}</b> holdings of ${weights.length}.</p>
-        <div class="pi-h">What changed</div><div class="pi-p">${drift}</div></div>
+        <div class="pi-h">Exposure changes</div><div class="pi-p">${drift}</div></div>
     </div></div>`;
 }
 // ── Results of email links (confirm / unsubscribe) ────────────────────────────
@@ -15699,7 +15695,7 @@ function downloadReport(){
     tbl(null,rows,{cols:{0:{textColor:MUT},1:{halign:'right',fontStyle:'bold'},2:{textColor:MUT,cellPadding:{left:28,top:4,bottom:4,right:4}},3:{halign:'right',fontStyle:'bold'}}});};
   const img=(id,x,w,label)=>{const c=document.getElementById(id);if(!c||!c.width)return 0;const h=w*c.height/c.width;doc.setFont('helvetica','bold');doc.setFontSize(7.5);doc.setTextColor(...MUT);doc.text(S(label).toUpperCase(),x,y,{charSpace:0.5});try{doc.addImage(c.toDataURL('image/png'),'PNG',x,y+6,w,h);}catch(e){}return h+14;};
 
-  // ── page 1: title + summary + regression
+  // ── page 1: title + regression
   header();y=82;
   doc.setFont('times','normal');doc.setFontSize(21);doc.setTextColor(...INK);doc.text(S(info.ticker),M,y+14);
   const tw=doc.getTextWidth(S(info.ticker));doc.setFontSize(13);doc.setTextColor(...MUT);doc.text(S(info.name&&info.name!==info.ticker?info.name:''),M+tw+10,y+14);
@@ -15708,11 +15704,6 @@ function downloadReport(){
   y+=36;
   para(`${ML[R.model]} · ${R.period} · ${R.freq==='monthly'?'monthly':'daily'} returns · ${r.n} observations${R.proxy?' · market-only proxy (factor data unavailable)':''}`,{size:8.5,color:MUT});
   if(typeof DEMO!=='undefined'&&DEMO)para('Example mode: DEMO is a simulated stock built from real Fama-French factor returns. Prices and valuation figures are illustrative, not real.',{size:8.5,color:[161,42,42]});
-  section('Summary');
-  const sh=document.querySelector('#sp-summary .fs-head');if(sh)para(sh.innerText,{font:'times',size:15,lh:1.3});y+=6;
-  document.querySelectorAll('#sp-summary .fs-list li').forEach(li=>{const t=li.innerText,k=t.indexOf(':');ensure(16);doc.setFont('helvetica','bold');doc.setFontSize(9.5);doc.setTextColor(...INK);const lab=S(t.slice(0,k+1));doc.text(lab,M,y+7.6);const lw=doc.getTextWidth(lab)+4;
-    doc.setFont('helvetica','normal');const L=doc.splitTextToSize(S(t.slice(k+1).trim()),CW-lw);doc.text(L,M+lw,y+7.6);y+=L.length*13.5+3;});
-  const nt=document.querySelector('#sp-summary .fs-note');if(nt){y+=2;para(nt.innerText,{size:8.5,color:MUT});}
   const HL=window.LAST_HL;
   if(HL&&HL.earnings){const e=HL.earnings;section('Latest earnings');
     para(`Reported ${fDate(e.date)}${e.title?' · '+e.title:''}`,{font:'times',size:13,lh:1.3});y+=4;
@@ -15758,7 +15749,7 @@ function downloadReport(){
   doc.save(`Skope_${info.ticker}_${loc}.pdf`);
 }
 
-// ── Sub-pages + auto-written factor summary (v21) ─────────────────────────────
+// ── Sub-pages (v21) ─────────────────────────────────────────────
 let SUBTAB='factors';
 function setSubTab(name){
   SUBTAB=name;
@@ -15802,63 +15793,6 @@ function filingsHTML(h){
     </div>`;
   }
   return out+`<div class="fl-src" style="margin:-4px 0 14px">Quoted directly from SEC filings.</div>`;
-}
-
-function factorSummaryHTML(ticker,model,r,annF,freq,proxy){
-  const names=FN[model],aa=r.alpha*annF,sg=v=>(v>=0?'+':'−')+Math.abs(v).toFixed(2);
-  const S={};names.forEach((n,i)=>{S[n]={b:r.betas[i],t:r.tStats[i],sig:Math.abs(r.tStats[i])>=1.96};});
-  const has=n=>!!S[n],pos=n=>has(n)&&S[n].sig&&S[n].b>0,neg=n=>has(n)&&S[n].sig&&S[n].b<0,cd=n=>`${n} ${sg(S[n].b)}`;
-  const mb=S['Mkt-RF'].b,mSig=S['Mkt-RF'].sig;
-  // 1. one-word style label from the combination of significant tilts
-  let style='';
-  if(pos('HML')&&pos('RMW'))style='quality-value';
-  else if(pos('HML')&&neg('RMW'))style='deep-value';
-  else if(pos('HML'))style='value';
-  else if(neg('HML')&&pos('MOM'))style='growth-momentum';
-  else if(neg('HML'))style='growth';
-  else if(pos('RMW')&&pos('CMA'))style='quality-compounder';
-  else if(pos('MOM'))style='momentum';
-  else if(pos('RMW')||pos('QMJ'))style='quality';
-  else if(neg('RMW')||neg('QMJ'))style='low-quality';
-  let size=pos('SMB')?'small-cap':neg('SMB')?'large-cap':'';
-  let risk=!mSig?'':mb<0.8?'defensive':mb>=1.2?'high-beta':'';
-  if(pos('SMB')&&mSig&&mb>=1.2){size='speculative small-cap';risk='';}
-  const words=[risk,size,style].filter(Boolean);
-  let head=(words.length?words.join(' '):'market-like')+' stock';
-  const aSig=r.alphaPVal<0.05,aTxt=aSig?(aa>0?`Positive alpha (+${(aa*100).toFixed(1)}%/yr).`:`Negative alpha (−${Math.abs(aa*100).toFixed(1)}%/yr).`):'No alpha.';
-  head=head.charAt(0).toUpperCase()+head.slice(1)+'. '+aTxt;
-  // 2. at most four one-line points
-  const pts=[];
-  const mWord=mb<0.3?'Very low':mb<0.8?'Low':mb<1.2?'Market-level':'High';
-  const mWhat=mb<0.3?'little link to the market':mb<0.8?'falls less in sell-offs, lags in rallies':mb<1.2?'moves with the market':'amplifies market moves';
-  pts.push(['Market',`${mWord} beta (${mb.toFixed(2)}): ${mWhat}${mSig?'':' <span class="fs-t">(not significant)</span>'}.`]);
-  const st=[],stc=[];
-  if(pos('HML')){st.push('value tilt');stc.push(cd('HML'));}if(neg('HML')){st.push('moves like growth stocks');stc.push(cd('HML'));}
-  if(pos('SMB')){st.push('small-cap');stc.push(cd('SMB'));}if(neg('SMB')){st.push('large-cap');stc.push(cd('SMB'));}
-  if(pos('MOM')){st.push('rides recent winners');stc.push(cd('MOM'));}if(neg('MOM')){st.push('contrarian, lags recent winners');stc.push(cd('MOM'));}
-  if(st.length)pts.push(['Style',`${st.join(', ')} (${stc.join(', ')}).`]);
-  else if(has('HML'))pts.push(['Style','no significant size, value or momentum tilt.']);
-  const q=[],qc=[];
-  if(pos('RMW')){q.push('profitable');qc.push(cd('RMW'));}if(neg('RMW')){q.push('low profitability');qc.push(cd('RMW'));}
-  if(pos('CMA')){q.push('invests conservatively');qc.push(cd('CMA'));}if(neg('CMA')){q.push('invests aggressively');qc.push(cd('CMA'));}
-  if(pos('QMJ')){q.push('high quality');qc.push(cd('QMJ'));}if(neg('QMJ')){q.push('low quality');qc.push(cd('QMJ'));}
-  if(pos('BAB')){q.push('low-risk tilt');qc.push(cd('BAB'));}if(neg('BAB')){q.push('high-risk tilt');qc.push(cd('BAB'));}
-  if(q.length)pts.push(['Quality',`${q.join(' and ')} (${qc.join(', ')}).`]);
-  else if(has('RMW'))pts.push(['Quality','no significant profitability or investment tilt.']);
-  const r2=(r.r2*100).toFixed(0),r2t=r.r2>=0.6?`Factors explain ${r2}%: behaves like a basket of its exposures.`:r.r2>=0.25?`Factors explain ${r2}%; the rest is company-specific.`:`Factors explain only ${r2}%: mostly company-specific.`;
-  const pm=v=>(v<0?'−':'')+Math.abs(v).toFixed(1);const at=aSig?`${aa>0?'+':''}${(aa*100).toFixed(1)}%/yr ${aa>0?'above':'below'} what the factors predict (t = ${pm(r.alphaTStat)}).`:`none (${pm(aa*100)}%/yr, t = ${pm(r.alphaTStat)}).`;
-  pts.push(['Alpha',`${at} ${r2t}`]);
-  const notes=[];
-  if((freq==='monthly'&&r.n<36)||(freq!=='monthly'&&r.n<250))notes.push(`Short sample (${r.n} obs.): treat as tentative.`);
-  if(proxy)notes.push('Factor data unavailable: market-only proxy used.');
-  if(model==='capm')notes.push('CAPM shows market risk only. Run FF5 + Momentum for style and quality.');
-  const nm=(curInfo&&curInfo.name&&curInfo.name!==ticker)?curInfo.name:ticker;
-  return `<div class="card fs-card"><div class="card-title">Summary · ${ML[model]}</div>
-    <div class="fs-head">${head}</div>
-    <div class="fs-sub">${nm} · ${r.n} ${freq==='monthly'?'monthly':'daily'} observations</div>
-    <ul class="fs-list fs-tight">${pts.map(([k,v])=>`<li><b>${k}:</b> ${v}</li>`).join('')}</ul>
-    ${notes.length?`<p class="fs-note">${notes.join(' ')}</p>`:''}
-    <p class="fs-foot">Only factors significant at 95% (|t| ≥ 1.96) are described. <a href="#" onclick="setSubTab('factors');return false;" style="color:var(--accent)">Full regression output →</a></p></div>`;
 }
 
 // ── Return distribution panel (v18) ───────────────────────────────────────────
@@ -16016,7 +15950,7 @@ async function runSingle(){
     setS('s',`${info.name||ticker} · R²=${(result.r2*100).toFixed(1)}% · α=${pct(result.alpha*annF)}${stars(result.alphaPVal)}`,'done');
     renderSingle(ticker,model,result,rawRets,mktRaw,st,annF,!ffData,freq);
     renderSingleRisk(ticker,stockData.monthly).catch(e=>console.warn('risk',e));
-    hlP.then(h=>{if(curInfo&&curInfo.ticker!==ticker)return;window.LAST_HL=h;const el=document.getElementById('sp-filings');if(el)el.innerHTML=filingsHTML(h);});
+    hlP.then(h=>{if(curInfo&&curInfo.ticker!==ticker)return;window.LAST_HL=h;const el=document.getElementById('sp-filings');if(el)el.innerHTML=filingsHTML(h)||'<div class="card"><div style="font-size:13px;color:var(--text3)">No recent earnings release or 10-K found for this ticker.</div></div>';});
   }catch(e){
     setS('s','Error: '+e.message,'error');
     document.getElementById('s-output').innerHTML=`<div class="card" style="border-left:3px solid var(--red)"><div class="card-title" style="color:var(--red)">Error</div><p style="font-family:inherit;font-size:12px;color:var(--red);margin-bottom:8px">${e.message}</p><p style="font-size:12px;color:var(--text2)">Check the ticker and your API key.</p></div>`;
@@ -16046,8 +15980,7 @@ function renderSingle(ticker,model,result,rawRets,mktRaw,st,annF,proxy,freq){
   document.getElementById('s-output').innerHTML=`
     ${proxy?`<div class="warn">⚠ French factors unavailable — SPY proxy used.</div>`:''}
     <div id="sp-summary">
-      ${factorSummaryHTML(ticker,model,result,annF,freq,proxy)}
-      <div id="sp-filings"></div>
+      <div id="sp-filings"><div class="card"><div style="font-size:13px;color:var(--text3)">Loading SEC filings…</div></div></div>
     </div>
     <div id="sp-factors">
       <div class="two-col">
@@ -16372,12 +16305,8 @@ function renderFrontier(){
   const R=IN_RES,out=document.getElementById('p-frontier');if(!R||!out)return;
   const L=R.L,c=L.cur,f1=v=>(v*100).toFixed(1)+'%',pts=v=>(v*100).toFixed(1)+' pts',keys=IN_KEYS.filter(([k])=>L[k]),g=R.gap;
   const over=c.maxW>R.cap+1e-6;
-  let head='';
-  if(g.ret!=null&&g.ret>0.0005)head+=`At your current volatility (${f1(c.sd)}), the frontier reaches ${f1(g.muF)} expected return: <b>${pts(g.ret)} more</b> than your mix. `;
-  if(g.risk!=null&&g.risk>0.0005)head+=`Or keep your ${f1(c.mu)} expected return with <b>${pts(g.risk)} less volatility</b>.`;
-  if(!head)head=over?`Your mix holds more than ${f1(R.cap)} in one stock, so it can sit outside this capped frontier. Set <b>Max per holding</b> to <b>No cap</b> to compare like for like.`
-    :'Your mix is already on or very close to the efficient frontier for these stocks under this model.';
   const notes=[];
+  if(over)notes.push(`Your largest holding is above the ${f1(R.cap)} cap. Set <b>Max per holding</b> to <b>No cap</b> to compare like for like.`);
   if(R.cap>R.capSel+1e-9)notes.push(`The cap was raised to ${f1(R.cap)} so ${R.N} holdings can still be spread out.`);
   if(R.model!==R.modelAsked)notes.push(`The frontier uses FF5 + Momentum, since ${escH(ML[R.modelAsked]||R.modelAsked)} has no long-run premia for its extra factors.`);
   const xLim=Math.max(...R.eff.map(p=>p.sd),...Object.values(L).map(p=>p.sd))*1.3,off=R.tk.map((t,i)=>({t,sd:Math.sqrt(R.S[i][i])})).filter(x=>x.sd>xLim);
@@ -16394,7 +16323,7 @@ function renderFrontier(){
   <div class="card">
     <div class="in-top"><div class="card-title" style="margin:0;border:none;padding:0">Efficient frontier</div>
       <label class="in-cap">Max per holding <select id="fr-cap" onchange="runFrontier()">${capOpt}</select></label></div>
-    <p class="in-sub">${head}</p>${notes.map(n=>`<div class="in-warn">${n}</div>`).join('')}
+    ${notes.map(n=>`<div class="in-warn">${n}</div>`).join('')}
     <div class="in-chart"><canvas id="in-fr" role="img" aria-label="Efficient frontier with current and alternative portfolios"></canvas></div>
   </div>
   <div class="card">
