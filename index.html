@@ -82,7 +82,6 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',-apple-system,'S
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:0.35}}
 /* Layout */
 .ind-layout{display:grid;grid-template-columns:1fr 260px;gap:16px;align-items:start;}
-.port-layout{display:grid;grid-template-columns:350px 1fr;gap:16px;align-items:start;}
 /* Cards */
 .card{background:var(--surface);border-radius:6px;box-shadow:var(--shadow);padding:18px 20px;margin-bottom:14px;}
 .card-title{font-size:10px;font-weight:700;color:var(--text3);margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid var(--border2);display:flex;justify-content:space-between;align-items:center;}
@@ -206,6 +205,73 @@ canvas{width:100%!important;display:block;}
 .mpill.ty{background:#e7f2ea;border-color:#d2d6d2;color:#111111;}
 .sv-btn{display:flex;align-items:center;gap:6px;background:none;border:1.5px solid var(--accent);color:var(--accent);border-radius:5px;padding:7px 14px;font-family:inherit;font-size:12px;font-weight:600;cursor:pointer;transition:all 0.15s;white-space:nowrap;flex-shrink:0;}
 .sv-btn:hover{background:var(--accent);color:#fff;}.sv-btn.saved{background:#e7f2ea;border-color:var(--green);color:var(--green);cursor:default;}
+/* Portfolio builder */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+.pb{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start;margin-bottom:24px;}
+.pb-main{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:14px;}
+.pb-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;}
+.pb-h{font-family:'Source Serif 4',Georgia,serif;font-weight:400;font-size:28px;line-height:1.2;margin:0;}
+.pb-count{font-family:'Inter',sans-serif;font-size:14px;color:var(--text3);margin-left:4px;}
+.pb-acts{display:flex;gap:18px;}
+.pb-link{border:none;background:none;padding:0;color:var(--accent);font-family:inherit;font-size:13px;font-weight:600;cursor:pointer;}.pb-link:hover{text-decoration:underline;}
+.pb-add{display:flex;align-items:center;gap:8px;height:44px;border:1px solid var(--border);border-radius:4px;padding:0 4px 0 12px;color:var(--text3);}
+.pb-add:focus-within{border-color:var(--accent);}
+.pb-add input{flex:1;border:none;outline:none;font-family:inherit;font-size:14px;color:var(--text);background:none;min-width:0;}
+.pb-add-btn{height:34px;padding:0 16px;border:none;border-radius:3px;background:var(--accent);color:#fff;font-family:inherit;font-size:13px;font-weight:600;cursor:pointer;}.pb-add-btn:hover{background:#2c5a46;}
+.pb-cov{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:12.5px;color:var(--text3);margin-top:-4px;}.pb-cov:empty{display:none;}
+.pb-chip{border:1px solid var(--border);background:#fff;border-radius:999px;padding:3px 10px;font-family:inherit;font-size:12px;color:var(--text2);cursor:pointer;}.pb-chip:hover{border-color:var(--accent);color:var(--accent);}
+.pb-tbl-wrap{overflow-x:auto;border-top:1px solid var(--text);}
+.pb-tbl{width:100%;border-collapse:collapse;min-width:560px;}
+.pb-tbl th{font-size:11.5px;font-weight:600;color:var(--text3);text-align:right;padding:10px 12px;border-bottom:1px solid var(--border);white-space:nowrap;}
+.pb-tbl td{text-align:right;padding:8px 12px;border-bottom:1px solid var(--border2);vertical-align:middle;}
+.pb-tbl th.pb-l,.pb-tbl td.pb-l{text-align:left;padding-left:0;}
+.pb-tbl th.pb-x,.pb-tbl td.pb-x{padding-right:0;width:28px;}
+.pb-cw{width:104px;}
+.pb-hold{display:flex;align-items:center;gap:10px;min-width:0;}
+.pb-sw{width:10px;height:10px;border-radius:2px;flex-shrink:0;}
+.pb-tk{font-weight:600;color:var(--text);}
+.pb-nm{font-size:12.5px;color:var(--text3);max-width:240px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.pb-px{color:var(--text2);white-space:nowrap;}
+.pb-in{width:84px;height:34px;text-align:right;border:1px solid var(--border);border-radius:4px;padding:0 8px;font-family:inherit;font-size:14px;font-variant-numeric:tabular-nums;color:var(--text);background:#fff;outline:none;}
+.pb-in:focus{border-color:var(--accent);}.pb-in::placeholder{color:#9aa09c;}
+.pb-pct{display:inline-flex;align-items:center;gap:4px;color:var(--text3);font-size:13px;}.pb-pct .pb-in{width:72px;}
+.pb-val{font-weight:500;white-space:nowrap;}
+.pb-rm{border:none;background:none;color:var(--text3);cursor:pointer;padding:6px;border-radius:3px;display:flex;}.pb-rm:hover{background:#f6e9e9;color:var(--red);}
+.pb-empty{text-align:center!important;color:var(--text3);padding:28px 0!important;font-size:13.5px;}
+.pb-note{margin:0;font-size:12.5px;color:var(--text3);}
+.pb-side{flex:1 1 320px;max-width:380px;border:1px solid var(--border);border-radius:6px;padding:22px;display:flex;flex-direction:column;gap:18px;}
+.pb-fld{display:flex;flex-direction:column;gap:6px;min-width:0;}
+.pb-fld label{font-size:12px;font-weight:600;color:var(--text2);}
+.pb-fld select,.pb-fld input[type=email],.pb-em-row select{height:38px;padding:0 10px;border:1px solid var(--border);border-radius:4px;background:#fff;font-family:inherit;font-size:13.5px;color:var(--text);width:100%;outline:none;}
+.pb-fld select:focus,.pb-fld input:focus{border-color:var(--accent);}
+.pb-pf{display:flex;gap:8px;}.pb-pf select{flex:1;min-width:0;}
+.pb-btn2{height:38px;padding:0 14px;border:1px solid var(--border);border-radius:4px;background:#fff;font-family:inherit;font-size:13px;color:var(--text);cursor:pointer;white-space:nowrap;}.pb-btn2:hover{border-color:var(--accent);color:var(--accent);}
+.pb-btn2.pf-del:hover{border-color:var(--red);color:var(--red);}
+.pb-btn-acc{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600;}.pb-btn-acc:hover{background:#2c5a46;color:#fff;}.pb-btn-acc:disabled{opacity:.5;cursor:default;}
+.pb-k{font-size:12px;font-weight:600;color:var(--text2);}
+.pb-big{font-family:'Source Serif 4',Georgia,serif;font-size:34px;line-height:1.15;margin-top:2px;}
+.pb-sub{font-size:13px;color:var(--text2);margin-top:4px;}
+.pb-sub a{color:var(--accent);font-weight:600;}
+.pb-bar{display:flex;gap:2px;height:10px;border-radius:2px;overflow:hidden;background:var(--border2);margin:14px 0 10px;}.pb-bar:empty{display:none;}
+.pb-bar>div{height:100%;}
+.pb-sum .px-note{font-size:11.5px;}.pb-sum .px-note button{font-size:11.5px;}
+.pb-sec{border-top:1px solid var(--border2);padding-top:16px;}
+.pb-opt{font-weight:400;color:var(--text3);}
+.pb-money{display:flex;align-items:center;height:38px;border:1px solid var(--border);border-radius:4px;padding:0 10px;color:var(--text3);}.pb-money:focus-within{border-color:var(--accent);}
+.pb-money input{border:none;outline:none;flex:1;min-width:0;margin-left:4px;font-family:inherit;font-size:14px;color:var(--text);font-variant-numeric:tabular-nums;background:none;}
+.pb-help{font-size:12px;color:var(--text3);line-height:1.5;}
+.pb-set{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}.pb-full{grid-column:1/-1;}
+.pb-run{height:44px;border:none;border-radius:4px;background:var(--accent);color:#fff;font-family:inherit;font-size:14px;font-weight:600;cursor:pointer;}.pb-run:hover{background:#2c5a46;}.pb-run:disabled{opacity:.45;cursor:not-allowed;}
+.pb-status{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--text3);margin-top:-8px;}
+.pb-email{border-top:1px solid var(--border2);padding-top:14px;}
+.pb-email summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--accent);list-style:none;text-align:center;}
+.pb-email summary::-webkit-details-marker{display:none;}
+.pb-email[open] summary{text-align:left;margin-bottom:12px;}
+.pb-em-row{display:flex;gap:8px;margin-top:10px;}.pb-em-row select{flex:1;}
+@media(max-width:760px){.pb-side{max-width:none;}}
+.pb-in::-webkit-outer-spin-button,.pb-in::-webkit-inner-spin-button,.pb-money input::-webkit-outer-spin-button,.pb-money input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0;}
+.pb-in,.pb-money input{-moz-appearance:textfield;}
+@media(max-width:600px){.pb-tbl{min-width:0;}.pb-tbl th:nth-child(2),.pb-tbl td:nth-child(2),.pb-nm{display:none;}.pb-tbl th,.pb-tbl td{padding-left:6px;padding-right:6px;}.pb-in{width:62px;}.pb-pct .pb-in{width:54px;}.pb-cw{width:auto;}}
 /* Portfolio */
 .port-panel{background:var(--surface);border-radius:6px;box-shadow:var(--shadow);}
 .port-hdr{padding:14px 16px 12px;border-bottom:1px solid var(--border2);}
@@ -478,64 +544,68 @@ canvas{width:100%!important;display:block;}
 
 <!-- PORTFOLIO -->
 <div id="pane-portfolio" style="display:none">
-  <div class="port-layout">
-    <div>
-      <div class="card" style="margin-bottom:14px"><div class="card-title">Step 1 · How much are you investing?</div>
-        <div id="inv-wrap"><div class="money-in"><span>$</span><input type="number" class="api-input" id="inv-amt" min="0" step="100" placeholder="30000" style="width:100%;background:#fff;font-size:15px" oninput="onInvAmt(this.value)"></div></div>
+  <div class="pb">
+    <section class="pb-main">
+      <div class="pb-head">
+        <h2 class="pb-h">Holdings <span id="pb-count" class="pb-count"></span></h2>
+        <div class="pb-acts"><button class="pb-link" onclick="equalWeight()">Equal weight</button><button class="pb-link" id="p-clear" onclick="clearPortfolio()">Clear all</button></div>
       </div>
-      <div class="port-panel">
-        <div class="port-hdr"><div class="port-title">Step 2 · Add stocks</div><div class="port-sub">Enter a % weight, a number of shares, or a dollar amount for each. Dollar amounts buy whole shares at the latest close, rounded down.</div></div>
-        <div class="pm-row"><span>Enter as</span><div style="display:flex;align-items:center;gap:10px"><div class="seg"><button id="pm-w" onclick="setPortMode('weights')">% weights</button><button id="pm-s" onclick="setPortMode('shares')">Shares</button><button id="pm-d" onclick="setPortMode('dollars')">Dollars</button></div><button class="clr-btn" id="p-clear" onclick="clearPortfolio()" title="Remove all holdings">Clear all</button></div></div>
-        <div class="pf-row"><select id="pf-select" onchange="pfSelectChanged(this.value)"><option value="">Saved portfolios…</option></select><button class="ghost-btn" onclick="saveNamedPortfolio()">Save</button><button class="ghost-btn pf-del" id="pf-del" style="display:none" onclick="deleteSavedPortfolio(document.getElementById('pf-select').value)">Delete</button></div>
-        <div id="weight-rows"><div class="wl-empty">Add tickers below or from Coverage List</div></div>
-        <div class="add-row">
-          <input class="add-input" id="p-add-input" placeholder="Type ticker..." onkeydown="if(event.key==='Enter')addWeightRow()">
-          <button class="add-btn" onclick="addWeightRow()">+ Add</button>
+      <div class="pb-add">
+        <label for="p-add-input" class="sr-only">Add a ticker</label>
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="M11 11l3.5 3.5"/></svg>
+        <input id="p-add-input" placeholder="Add a ticker, e.g. MSFT" autocomplete="off" onkeydown="if(event.key==='Enter')addWeightRow()">
+        <button class="pb-add-btn" onclick="addWeightRow()">Add</button>
+      </div>
+      <div class="pb-cov" id="p-wl-list"></div>
+      <div class="pb-tbl-wrap">
+        <table class="pb-tbl">
+          <thead><tr><th class="pb-l">Holding</th><th>Last close</th><th class="pb-cw">Shares</th><th class="pb-cw">Weight</th><th>Value</th><th class="pb-x"><span class="sr-only">Remove</span></th></tr></thead>
+          <tbody id="weight-rows"></tbody>
+        </table>
+      </div>
+      <p class="pb-note">Type shares or a weight for each holding and the other fills in. With an amount to invest, weights become whole shares at the latest close, rounded down.</p>
+    </section>
+
+    <aside class="pb-side">
+      <div class="pb-fld">
+        <label for="pf-select">Portfolio</label>
+        <div class="pb-pf"><select id="pf-select" onchange="pfSelectChanged(this.value)"><option value="">Saved portfolios…</option></select><button class="pb-btn2" onclick="saveNamedPortfolio()">Save</button><button class="pb-btn2 pf-del" id="pf-del" style="display:none" onclick="deleteSavedPortfolio(document.getElementById('pf-select').value)">Delete</button></div>
+      </div>
+      <div class="pb-sum">
+        <div class="pb-k" id="pb-k">Invested</div>
+        <div class="pb-big" id="pb-total">$0</div>
+        <div class="pb-sub" id="pb-sub">Add holdings to get started.</div>
+        <div class="pb-bar" id="pb-bar" role="img" aria-label="Allocation"></div>
+        <div class="px-note"><span id="px-note">Prices: latest end-of-day close</span><button onclick="refreshPortPrices(true)">Refresh</button></div>
+      </div>
+      <div class="pb-sec pb-fld">
+        <label for="inv-amt">Amount to invest <span class="pb-opt">· optional</span></label>
+        <div class="pb-money"><span>$</span><input type="number" id="inv-amt" min="0" step="100" placeholder="30,000" oninput="onInvAmt(this.value)"></div>
+        <div class="pb-help">Leave blank to work in shares and weights only.</div>
+      </div>
+      <div class="pb-sec pb-set">
+        <div class="pb-fld"><label for="p-period">History</label><select id="p-period"><option value="756">3 years</option><option value="1260" selected>5 years</option><option value="2520">10 years</option></select></div>
+        <div class="pb-fld"><label for="p-bench">Benchmark</label><select id="p-bench"><option value="SPY">S&amp;P 500</option><option value="QQQ">Nasdaq 100</option><option value="IWM">Russell 2000</option></select></div>
+        <div class="pb-fld pb-full"><label for="p-model">Model</label><select id="p-model"><option value="capm">CAPM</option><option value="ff3" selected>Fama-French 3-factor</option><option value="ff5">Fama-French 5-factor</option><option value="ff5mom">FF5 + Momentum</option><option value="qmj">FF5 + Quality (QMJ)</option><option value="kitchen">Kitchen sink</option></select></div>
+        <input type="hidden" id="p-freq" value="monthly">
+      </div>
+      <button class="pb-run" id="p-runBtn" onclick="runPortfolio()">Analyze portfolio</button>
+      <div class="pb-status"><div class="sdot" id="p-dot"></div><span id="p-status">Weights need to add to 100%</span></div>
+      <details class="pb-email" id="email-updates" ontoggle="if(this.open)renderSubPf()">
+        <summary>Email me updates on this portfolio</summary>
+        <div class="pb-email-in">
+          <p class="pb-help" style="margin:0 0 10px">Performance, factor exposures, risk and headlines, weekly or monthly.</p>
+          <div class="pb-fld"><label for="sub-pf">Portfolio</label><select id="sub-pf" onchange="subPfChanged()"></select></div>
+          <div id="sub-pf-info" class="pb-help" style="margin:4px 0 10px"></div>
+          <div class="pb-fld"><label for="sub-email">Email</label><input type="email" id="sub-email" placeholder="you@example.com" autocomplete="email" onkeydown="if(event.key==='Enter')subscribeReports()"></div>
+          <div class="pb-em-row"><label for="sub-freq" class="sr-only">How often</label><select id="sub-freq"><option value="weekly">Weekly (Mondays)</option><option value="monthly">Monthly</option></select><button class="pb-btn2 pb-btn-acc" id="sub-btn" onclick="subscribeReports()">Sign up</button></div>
+          <div id="sub-msg" style="font-size:12px;margin-top:8px;min-height:16px"></div>
+          <div class="pb-help">You'll get a confirmation email first. One portfolio per email address; signing up again replaces it. Every email has an unsubscribe link.</div>
         </div>
-        <div class="w-summary" id="w-sum-shares" style="display:none">
-          <div class="sh-tot" id="sh-tot" style="margin-top:0"></div>
-          <div class="px-note"><span id="px-note">Prices: latest end-of-day close</span><button onclick="refreshPortPrices(true)">Refresh prices</button></div>
-        </div>
-        <div class="w-summary" id="w-sum-weights">
-          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px">
-            <span style="font-size:11px;font-weight:700;color:var(--text2);">Current weights</span>
-            <span id="w-total-val" style="font-family:inherit;font-size:14px;font-weight:700">0%</span>
-          </div>
-          <div class="w-bar-wrap"><div class="w-bar" id="w-bar" style="width:0%"></div></div>
-          <div class="sh-tot" id="w-alloc" style="display:none"></div>
-          <div style="display:flex;gap:8px">
-            <button class="ghost-btn" onclick="equalWeight()" style="flex:1">Equal weight</button>
-            <button class="ghost-btn" onclick="normalizeWeights()" style="flex:1">Normalize</button>
-          </div>
-        </div>
-      </div>
-      <div class="card" style="margin-top:14px"><div class="card-title">Step 3 · Analyze</div>
-        <p class="bmp-fine" style="margin-bottom:10px">Full performance, factor and risk analysis of the weights in Step 2.</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px">
-          <div class="field"><label>History</label><select id="p-period" style="width:100%"><option value="756">3 Years</option><option value="1260" selected>5 Years</option><option value="2520">10 Years</option></select></div>
-          <div class="field"><label>Benchmark</label><select id="p-bench" style="width:100%"><option value="SPY">S&P 500 (SPY)</option><option value="QQQ">Nasdaq (QQQ)</option><option value="IWM">Russell 2000 (IWM)</option></select></div>
-          <div class="field" style="grid-column:1/-1"><label>Model</label><select id="p-model" style="width:100%"><option value="capm">CAPM</option><option value="ff3" selected>FF 3-Factor</option><option value="ff5">FF 5-Factor</option><option value="ff5mom">FF5+MOM</option><option value="qmj">FF5+QMJ</option><option value="kitchen">Kitchen Sink</option></select></div>
-          <input type="hidden" id="p-freq" value="monthly">
-        </div>
-        <button class="ghost-btn" id="p-runBtn" onclick="runPortfolio()" style="width:100%">Analyze current weights</button>
-        <div class="status-bar" style="margin-top:10px;margin-bottom:0"><div class="sdot" id="p-dot"></div><span id="p-status">Weights must add to 100%</span></div>
-      </div>
-      <div class="card" style="margin-top:14px" id="email-updates"><div class="card-title">Email updates</div>
-        <p class="bmp-fine" style="margin-bottom:10px">Get a portfolio's performance, factor exposures, risk and headlines by email.</p>
-        <div class="field" style="margin-bottom:8px"><label>Portfolio</label><select id="sub-pf" style="width:100%" onchange="subPfChanged()"></select></div>
-        <div id="sub-pf-info" style="font-size:11px;color:var(--text3);line-height:1.5;margin:-2px 0 10px"></div>
-        <div class="field" style="margin-bottom:8px"><label>Email</label><input type="email" id="sub-email" class="api-input" placeholder="you@example.com" autocomplete="email" style="width:100%;background:#fff" onkeydown="if(event.key==='Enter')subscribeReports()"></div>
-        <div style="display:flex;gap:8px"><select id="sub-freq" style="flex:1;background:var(--surface2);border:1px solid var(--border);border-radius:4px;padding:7px 8px;font-family:inherit;font-size:12.5px"><option value="weekly">Weekly (Mondays)</option><option value="monthly">Monthly</option></select><button class="run-btn" id="sub-btn" onclick="subscribeReports()" style="white-space:nowrap">Email me updates</button></div>
-        <div id="sub-msg" style="font-size:12px;margin-top:8px;min-height:16px"></div>
-        <div style="font-size:11px;color:var(--text3);line-height:1.5">You'll get a confirmation email first. One portfolio per email address: signing up again with another portfolio replaces the first. Every email has an unsubscribe link.</div>
-      </div>
-      <div class="wl-panel" style="position:static;margin-top:14px">
-        <div class="wl-hdr"><span class="wl-ttl">Coverage List</span><span style="font-size:10px;color:var(--text3)">click + to add</span></div>
-        <div id="p-wl-list"><div class="wl-empty">No tickers saved yet.</div></div>
-      </div>
-    </div>
-    <div id="p-output"><div class="empty">Start on the left<br><div class="small">Enter an amount · Add stocks · Analyze</div></div></div>
+      </details>
+    </aside>
   </div>
+  <div id="p-output"></div>
 </div>
 
 <!-- COMPARE -->
@@ -14703,9 +14773,9 @@ function renderWL(){
   if(curInfo){const s=l.some(i=>i.ticker===curInfo.ticker);const b=document.getElementById('s-saveBtn');if(b){b.className='sv-btn'+(s?' saved':'');b.textContent=s?'✓ Saved':'+ Save to List';}}
 }
 function renderPortWL(){
-  const l=loadWL(),el=document.getElementById('p-wl-list');
-  if(!l.length){el.innerHTML=`<div class="wl-empty">No tickers saved yet.</div>`;return;}
-  el.innerHTML=l.map(i=>`<div class="wl-item"><div style="flex:1;min-width:0"><div style="display:flex;align-items:center;gap:7px"><span class="wl-tk" style="cursor:default">${i.ticker}</span>${i.exch?`<span class="wl-ex">${i.exch}</span>`:''}</div><div class="wl-nm">${i.name||'—'}</div></div><button class="wl-add" onclick="addWeightRowFromWL('${i.ticker}','${(i.name||'').replace(/'/g,"\\'")}')">+ Add</button></div>`).join('');
+  const el=document.getElementById('p-wl-list');if(!el)return;
+  const have=new Set(portfolioRows.map(r=>r.ticker)),l=loadWL().filter(i=>!have.has(i.ticker)).slice(0,10);
+  el.innerHTML=l.length?'<span>From your coverage list</span>'+l.map(i=>`<button class="pb-chip" title="${escH(i.name||i.ticker)}" onclick="addWeightRowFromWL('${i.ticker}','${(i.name||'').replace(/'/g,"\\'").replace(/"/g,'&quot;')}')">+ ${i.ticker}</button>`).join(''):'';
 }
 function loadFromWL(t){document.getElementById('s-ticker').value=t;switchTab('single');runSingle();}
 
@@ -14722,8 +14792,8 @@ function addWeightRow(ticker,name,w){
 }
 function addWeightRowFromWL(t,n){if(portfolioRows.find(r=>r.ticker===t)){toast(`${t} already in portfolio`);return;}portfolioRows.push({ticker:t,name:n,weight:0});savePort();renderWeightRows();updateWeightBar();refreshPortPrices();toast(`${t} added`);}
 function removeWeightRow(t){portfolioRows=portfolioRows.filter(r=>r.ticker!==t);syncWeightsFromShares();savePort();renderWeightRows();updateWeightBar();}
-function onWChange(t,v){const r=portfolioRows.find(r=>r.ticker===t);if(r)r.weight=parseFloat(v)||0;savePort();updateWeightBar();}
-// Remove every holding from Step 2 (keeps the Step 1 amount)
+function onWChange(t,v){onWeightEdit(t,v);}
+// Remove every holding (keeps the amount to invest)
 function clearPortfolio(){
   if(!portfolioRows.length){toast('Nothing to clear');return;}
   if(!confirm(`Remove all ${portfolioRows.length} holdings?`))return;
@@ -14731,54 +14801,83 @@ function clearPortfolio(){
   const o=document.getElementById('p-output');if(o&&document.getElementById('bmp-order'))o.innerHTML='';
   toast('Holdings cleared');
 }
-function equalWeight(){if(!portfolioRows.length)return;const w=+(100/portfolioRows.length).toFixed(2);portfolioRows.forEach((r,i)=>r.weight=i===portfolioRows.length-1?+(100-w*(portfolioRows.length-1)).toFixed(2):w);savePort();renderWeightRows();updateWeightBar();}
-function normalizeWeights(){const tot=portfolioRows.reduce((s,r)=>s+r.weight,0);if(!tot){toast('All weights 0');return;}portfolioRows.forEach(r=>r.weight=+((r.weight/tot)*100).toFixed(2));const d=100-portfolioRows.reduce((s,r)=>s+r.weight,0);if(portfolioRows.length)portfolioRows[portfolioRows.length-1].weight=+(portfolioRows[portfolioRows.length-1].weight+d).toFixed(2);savePort();renderWeightRows();updateWeightBar();}
+function equalWeight(){if(!portfolioRows.length)return;toWeightsMode();const w=+(100/portfolioRows.length).toFixed(2);portfolioRows.forEach((r,i)=>r.weight=i===portfolioRows.length-1?+(100-w*(portfolioRows.length-1)).toFixed(2):w);savePort();renderWeightRows();}
+function normalizeWeights(){const tot=portfolioRows.reduce((s,r)=>s+(+r.weight||0),0);if(!tot){toast('All weights 0');return;}toWeightsMode();portfolioRows.forEach(r=>r.weight=+(((+r.weight||0)/tot)*100).toFixed(2));const d=100-portfolioRows.reduce((s,r)=>s+r.weight,0);if(portfolioRows.length)portfolioRows[portfolioRows.length-1].weight=+(portfolioRows[portfolioRows.length-1].weight+d).toFixed(2);savePort();renderWeightRows();}
+const PB_COLORS=['#1d4433','#3a6b55','#5c8a74','#86ab98','#b3cbbe','#d6e3dc'];
+// One table: every row has Shares and Weight. Editing shares makes shares the source of truth (weights follow);
+// editing a weight makes weights the source (shares follow from the optional amount to invest).
 function renderWeightRows(){
-  const el=document.getElementById('weight-rows');
-  syncPortModeUI();
-  if(!portfolioRows.length){el.innerHTML=`<div class="wl-empty">Add tickers below or from Coverage List</div>`;return;}
-  if(PORT_MODE==='shares'&&PORT_IN==='dollars'){
-    calcDollarShares();
-    el.innerHTML=portfolioRows.map(r=>`<div class="weight-row dl"><div style="min-width:0"><div class="w-ticker">${r.ticker}</div><div class="w-name" id="wp-${r.ticker}">${pxLine(r)}</div></div><div class="money-in w-money"><span>$</span><input type="number" class="w-input" value="${r.dollars||''}" placeholder="0" title="Dollars to invest" min="0" step="any" oninput="onDChange('${r.ticker}',this.value)"></div><div class="w-val" id="wv-${r.ticker}"></div><button class="w-rm" onclick="removeWeightRow('${r.ticker}')">✕</button></div>`).join('');
-    updateShareSummary();return;
-  }
-  if(PORT_MODE==='shares'){
-    el.innerHTML=portfolioRows.map(r=>{const px=PRICES[r.ticker];return`<div class="weight-row sh"><div style="min-width:0"><div class="w-ticker">${r.ticker}</div><div class="w-name" id="wp-${r.ticker}">${pxLine(r)}</div></div><input type="number" class="w-input" value="${r.shares||''}" placeholder="0" title="Shares" min="0" step="1" oninput="onSChange('${r.ticker}',this.value)"><div class="w-val" id="wv-${r.ticker}"></div><button class="w-rm" onclick="removeWeightRow('${r.ticker}')">✕</button></div>`;}).join('');
-    updateShareSummary();return;
-  }
-  el.innerHTML=portfolioRows.map(r=>`<div class="weight-row wd"><div style="min-width:0"><div class="w-ticker">${r.ticker}</div><div class="w-name" id="wp-${r.ticker}">${PRICES[r.ticker]||PX_BUSY||PX_BAD.has(r.ticker)?pxLine(r):escH(r.name||'')}</div></div><input type="number" class="w-input" value="${r.weight||''}" placeholder="%" min="0" max="100" step="0.01" oninput="onWChange('${r.ticker}',this.value)"><div class="w-val" id="wv-${r.ticker}"></div><button class="w-rm" onclick="removeWeightRow('${r.ticker}')">✕</button></div>`).join('');
-  updateWeightAlloc();
+  const el=document.getElementById('weight-rows');if(!el)return;
+  if(PORT_IN==='dollars'){calcDollarShares();PORT_IN='shares';try{localStorage.setItem(PORT_IN_KEY,'shares');}catch(e){}}
+  syncPortModeUI();renderPortWL();
+  const c=document.getElementById('pb-count');if(c)c.textContent=portfolioRows.length?'· '+portfolioRows.length:'';
+  if(!portfolioRows.length){el.innerHTML='<tr><td colspan="6" class="pb-empty">Add a ticker above to start building.</td></tr>';refreshPortView();return;}
+  el.innerHTML=portfolioRows.map((r,i)=>`<tr>
+    <td class="pb-l"><div class="pb-hold"><span class="pb-sw" style="background:${PB_COLORS[i%PB_COLORS.length]}"></span><div style="min-width:0"><div class="pb-tk">${escH(r.ticker)}</div>${r.name&&r.name!==r.ticker?`<div class="pb-nm">${escH(r.name)}</div>`:''}</div></div></td>
+    <td class="pb-px" id="wp-${r.ticker}">${pxLine(r)}</td>
+    <td><input class="pb-in" id="ws-${r.ticker}" type="number" min="0" step="1" aria-label="${escH(r.ticker)} shares" oninput="onSharesEdit('${r.ticker}',this.value)"></td>
+    <td><span class="pb-pct"><input class="pb-in" id="ww-${r.ticker}" type="number" min="0" max="100" step="0.1" aria-label="${escH(r.ticker)} weight" oninput="onWeightEdit('${r.ticker}',this.value)">%</span></td>
+    <td class="pb-val" id="wv-${r.ticker}"></td>
+    <td class="pb-x"><button class="pb-rm" aria-label="Remove ${escH(r.ticker)}" onclick="removeWeightRow('${r.ticker}')"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 3l8 8M11 3l-8 8"/></svg></button></td></tr>`).join('');
+  refreshPortView();
 }
-// Weights mode: dollars and whole shares each weight buys from the Step 1 amount
-function updateWeightAlloc(){
-  if(PORT_MODE==='shares')return;
-  const amt=INV_AMT,tot=portfolioRows.reduce((s,r)=>s+(+r.weight||0),0);
-  const items=portfolioRows.map(r=>({a:{ticker:r.ticker},w:(+r.weight||0)/100,p:PRICES[r.ticker]?.c||0}));
-  const ok=amt>0&&tot<=100.5,al=ok?bmpAllocate(amt,items,false):null;
-  portfolioRows.forEach((r,i)=>{const el=document.getElementById('wv-'+r.ticker);if(!el)return;const p=items[i].p;
-    el.innerHTML=!p?`<b style="color:var(--text3)">—</b><span>${PX_BAD.has(r.ticker)?'no price':''}</span>`
-      :!al?`<b style="color:var(--text3)">${usd(p)}</b><span>per share</span>`
-      :`<b>${usd(al.sh[i]*p,0)}</b><span>${al.sh[i].toLocaleString('en-US')} sh</span>`;});
-  const box=document.getElementById('w-alloc');if(!box)return;
-  if(!amt||!portfolioRows.length){box.style.display='none';return;}
-  box.style.display='';
-  if(!al){box.innerHTML=`<span style="grid-column:1/-1;color:var(--red)">Weights add to more than 100%.</span>`;return;}
-  const inv=al.sh.reduce((s,n,i)=>s+n*items[i].p,0),left=amt-inv;
-  const ds=[...new Set(portfolioRows.map(r=>PRICES[r.ticker]?.d).filter(Boolean))].sort();
-  box.innerHTML=`<span>Invested</span><b>${usd(inv)} <span style="color:var(--text3);font-weight:500">${(inv/amt*100).toFixed(1)}%</span></b><span>Cash left</span><b>${usd(left)} <span style="color:var(--text3);font-weight:500">${(left/amt*100).toFixed(1)}%</span></b>
-    <span style="grid-column:1/-1;font-size:10.5px;color:var(--text3);display:flex;justify-content:space-between;gap:8px;margin-top:2px"><span>${PX_BUSY?'Getting prices…':ds.length?`Whole shares at the ${escH(pxDate(ds[ds.length-1]))} close`:'Whole shares at the latest close'}</span><a href="#" onclick="runSizing();return false" style="color:var(--accent);font-weight:600">Order table →</a></span>`;
+function toWeightsMode(){if(PORT_MODE!=='shares')return;PORT_MODE='weights';try{localStorage.setItem(PORT_MODE_KEY,'weights');}catch(e){}}
+// Whole shares each weight buys from the amount to invest (weights mode only)
+function curAlloc(){
+  if(PORT_MODE==='shares'||!(INV_AMT>0))return null;
+  const tot=portfolioRows.reduce((s,r)=>s+(+r.weight||0),0);if(tot>100.5)return null;
+  return bmpAllocate(INV_AMT,portfolioRows.map(r=>({w:(+r.weight||0)/100,p:PRICES[r.ticker]?.c||0})),false);
 }
+function onSharesEdit(t,v){
+  if(PORT_MODE!=='shares'){const al=curAlloc();
+    portfolioRows.forEach((r,i)=>{r.shares=al&&PRICES[r.ticker]?al.sh[i]:0;delete r.dollars;});
+    PORT_MODE='shares';PORT_IN='shares';try{localStorage.setItem(PORT_MODE_KEY,'shares');localStorage.setItem(PORT_IN_KEY,'shares');}catch(e){}}
+  const r=portfolioRows.find(r=>r.ticker===t);if(!r)return;r.shares=Math.max(0,parseFloat(v)||0);delete r.dollars;
+  syncWeightsFromShares();refreshPortView();
+}
+function onWeightEdit(t,v){toWeightsMode();const r=portfolioRows.find(r=>r.ticker===t);if(!r)return;r.weight=Math.max(0,parseFloat(v)||0);savePort();refreshPortView();}
+function refreshPortView(){
+  const sh=PORT_MODE==='shares',al=sh?null:curAlloc(),act=document.activeElement;
+  const wt=portfolioRows.reduce((s,r)=>s+(+r.weight||0),0);let inv=0,known=true;
+  portfolioRows.forEach((r,i)=>{
+    const p=PRICES[r.ticker]?.c||0,n=sh?(+r.shares||0):(al&&p?al.sh[i]:null),val=n!=null&&p?n*p:null;
+    if(val!=null)inv+=val;
+    if(!p&&(sh?(+r.shares>0):(+r.weight>0)))known=false;
+    const s=document.getElementById('ws-'+r.ticker);
+    if(s&&s!==act){s.value=n==null?'':(sh?(r.shares||''):n);s.placeholder=n==null?'—':'0';s.title=n==null&&!sh?'Enter an amount to invest to see whole shares':'';}
+    const w=document.getElementById('ww-'+r.ticker);
+    if(w&&w!==act)w.value=r.weight?(sh?(+r.weight).toFixed(1):+r.weight):'';
+    const vEl=document.getElementById('wv-'+r.ticker);
+    if(vEl)vEl.innerHTML=val!=null?usd(val,0):`<span style="color:var(--text3)">—</span>`;
+  });
+  const big=document.getElementById('pb-total'),k=document.getElementById('pb-k'),sub=document.getElementById('pb-sub'),bar=document.getElementById('pb-bar');
+  if(big){const n=portfolioRows.length,parts=[];
+    const wOk=Math.abs(wt-100)<0.1,wCol=wOk?'var(--green)':wt>100?'var(--red)':'var(--amber)';
+    if(!n){k.textContent='Invested';big.textContent=INV_AMT>0?usd(0,0):'$0';sub.textContent='Add holdings to get started.';}
+    else if(sh||al){
+      const cash=sh?portAccount().cash:al.left;
+      k.textContent='Invested';big.textContent=usd(inv,0);
+      parts.push(`in ${n} holding${n>1?'s':''}`);
+      if(INV_AMT>0)parts.push(cash<-0.005?`<span style="color:var(--red)">${usd(-cash,0)} over budget</span>`:`${usd(cash,0)} cash`);
+      if(!sh)parts.push(`<span style="color:${wCol}">weights ${wt.toFixed(1)}%</span>`);
+      if(!known)parts.push('some prices missing');
+      sub.innerHTML=parts.join(' · ');
+    }else{
+      k.textContent='Total weight';big.innerHTML=`<span style="color:${wOk?'var(--text)':wCol}">${wt.toFixed(1)}%</span>`;
+      sub.innerHTML=`${n} holding${n>1?'s':''}${wOk?'':' · <a href="#" onclick="normalizeWeights();return false">Scale to 100%</a>'}`;
+    }
+    if(n&&!sh&&al&&!wOk)sub.innerHTML+=' · <a href="#" onclick="normalizeWeights();return false">Scale to 100%</a>';
+  }
+  if(bar){bar.innerHTML=portfolioRows.length?portfolioRows.map((r,i)=>(+r.weight||0)>0?`<div style="width:${Math.min(+r.weight,100)}%;background:${PB_COLORS[i%PB_COLORS.length]}" title="${escH(r.ticker)} ${(+r.weight).toFixed(1)}%"></div>`:'').join(''):'';
+    bar.setAttribute('aria-label','Allocation: '+portfolioRows.map(r=>`${r.ticker} ${(+r.weight||0).toFixed(1)}%`).join(', '));}
+  const dot=document.getElementById('p-dot'),st=document.getElementById('p-status');
+  if(dot&&st&&dot.className==='sdot'){const n=portfolioRows.length;st.textContent=!n?'Add holdings to analyze':Math.abs(wt-100)<=0.5?'Ready to analyze':`Weights add to ${wt.toFixed(1)}%; they need to total 100%`;}
+  updatePxNote();
+}
+function updateWeightAlloc(){refreshPortView();}
 let INV_AMT=0;try{INV_AMT=+localStorage.getItem('skope_bmp_amt')||0;}catch(e){}
 function onInvAmt(v){INV_AMT=Math.max(0,parseFloat(v)||0);try{localStorage.setItem('skope_bmp_amt',String(INV_AMT));}catch(e){}updateWeightAlloc();updateShareSummary();}
-function updateWeightBar(){
-  if(PORT_MODE==='shares'){updateShareSummary();return;}
-  updateWeightAlloc();
-  const tot=portfolioRows.reduce((s,r)=>s+r.weight,0);
-  const v=document.getElementById('w-total-val'),bar=document.getElementById('w-bar');
-  v.textContent=tot.toFixed(1)+'%';bar.style.width=Math.min(tot,100)+'%';
-  const ok=Math.abs(tot-100)<0.1;v.style.color=ok?'var(--green)':tot>100?'var(--red)':'var(--amber)';
-  bar.className='w-bar'+(ok?'':tot>100?' over':' under');
-}
+function updateWeightBar(){refreshPortView();}
 
 // ── Shares mode: value holdings at the latest end-of-day close ──────────────
 // Prices come from Twelve Data's /eod endpoint (the most recent completed trading day's close),
@@ -14789,7 +14888,7 @@ try{PORT_MODE=localStorage.getItem(PORT_MODE_KEY)==='shares'?'shares':'weights';
 const usd=(v,d=2)=>(v<0?'−':'')+'$'+Math.abs(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
 const shFmt=v=>Number.isInteger(v)?v.toLocaleString('en-US'):v.toLocaleString('en-US',{maximumFractionDigits:4});
 const pxDate=d=>{if(!d)return'';const t=new Date(d+'T12:00:00');return t.toLocaleDateString('en-US',{month:'short',day:'numeric'});};
-function pxLine(r){const px=PRICES[r.ticker];return px?`<span class="w-px">${usd(px.c)}</span> a share`:PX_BAD.has(r.ticker)?'<span style="color:var(--red)">No price found</span>':(PX_BUSY?'Getting price…':'No price yet');}
+function pxLine(r){const px=PRICES[r.ticker];return px?usd(px.c):PX_BAD.has(r.ticker)?'<span style="color:var(--red)">No price</span>':(PX_BUSY?'<span style="color:var(--text3)">…</span>':'<span style="color:var(--text3)">—</span>');}
 async function fetchEOD(tickers,force=false){
   const k=getApiKey();if(!k||LIVE)throw new Error('Add your Twelve Data key to get prices');
   const fresh=t=>PRICES[t]&&Date.now()-PRICES[t].at<6*3600e3;
@@ -14805,7 +14904,7 @@ async function fetchEOD(tickers,force=false){
 async function refreshPortPrices(force=false){
   if(!portfolioRows.length||PX_BUSY)return;
   if(LIVE||!getApiKey()){PX_ERR='key';updateShareSummary();return;}
-  PX_BUSY=true;PX_ERR='';portfolioRows.forEach(r=>{const e=document.getElementById('wp-'+r.ticker);if(e&&!PRICES[r.ticker])e.innerHTML='Getting price…';});updateShareSummary();
+  PX_BUSY=true;PX_ERR='';portfolioRows.forEach(r=>{const e=document.getElementById('wp-'+r.ticker);if(e&&!PRICES[r.ticker])e.innerHTML='<span style="color:var(--text3)">…</span>';});updateShareSummary();
   try{const bad=await fetchEOD(portfolioRows.map(r=>r.ticker),force);bad.forEach(t=>PX_BAD.add(t));}
   catch(e){PX_ERR=e.message;}
   PX_BUSY=false;portfolioRows.forEach(r=>{const e=document.getElementById('wp-'+r.ticker);if(e)e.innerHTML=pxLine(r);});
@@ -14820,16 +14919,8 @@ function syncWeightsFromShares(){
   savePort();
 }
 function portAccount(){const inv=portfolioRows.reduce((s,r)=>s+(+r.shares||0)*(PRICES[r.ticker]?.c||0),0),tot=INV_AMT>0?INV_AMT:inv;return{inv,cash:tot-inv,tot};}
-function updateShareSummary(){
-  if(PORT_MODE!=='shares')return;
-  const A=portAccount();
-  portfolioRows.forEach(r=>{const el=document.getElementById('wv-'+r.ticker);if(!el)return;const px=PRICES[r.ticker],sh=+r.shares||0;
-    if(PORT_IN==='dollars'){const d=+r.dollars||0;el.innerHTML=!px?`<b style="color:var(--text3)">—</b><span>${d?'needs price':''}</span>`:!d?`<b style="color:var(--text3)">0 sh</b><span>enter dollars</span>`:sh?`<b>${sh.toLocaleString('en-US')} sh</b><span>${usd(sh*px.c)} · ${A.tot>0?(sh*px.c/A.tot*100).toFixed(1):'0.0'}%</span>`:`<b style="color:var(--amber)">0 sh</b><span>under ${usd(px.c)}</span>`;return;}
-    el.innerHTML=!px?`<b style="color:var(--text3)">—</b><span>${sh?'needs price':''}</span>`:sh?`<b>${usd(sh*px.c)}</b><span>${A.tot>0?(sh*px.c/A.tot*100).toFixed(1):'0.0'}%</span>`:`<b style="color:var(--text3)">$0</b><span>enter shares</span>`;});
-  const t=document.getElementById('sh-tot');
-  const g=v=>`<span style="color:var(--text3);font-weight:500">${(v/A.tot*100).toFixed(1)}%</span>`;
-  if(t)t.innerHTML=A.tot>0?`<span>Invested</span><b>${usd(A.inv)} ${g(A.inv)}</b>${A.cash<-0.005?`<span style="color:var(--red)">Over budget</span><b style="color:var(--red)">${usd(-A.cash)}</b>`:`<span>Cash left</span><b>${usd(A.cash)} ${g(A.cash)}</b>`}<span style="color:var(--text);font-weight:700">Total</span><b class="big">${usd(A.tot)}</b>`
-    :`<span style="grid-column:1/-1;color:var(--text3)">${PORT_IN==='dollars'?'Enter dollar amounts to see the whole shares they buy at the latest close.':'Enter shares to see what they cost at the latest close.'}</span>`;
+function updateShareSummary(){refreshPortView();}
+function updatePxNote(){
   const n=document.getElementById('px-note');if(!n)return;
   const ds=[...new Set(portfolioRows.map(r=>PRICES[r.ticker]?.d).filter(Boolean))].sort(),miss=portfolioRows.filter(r=>!PRICES[r.ticker]&&PX_BAD.has(r.ticker)).map(r=>r.ticker);
   n.innerHTML=PX_BUSY?'Getting latest closing prices…':PX_ERR==='key'?`<a href="#" onclick="openKeyPage('Add your Twelve Data key to get prices. You only need to do this once.');return false" style="color:var(--accent)">Add your Twelve Data key</a> to get prices`
@@ -14841,10 +14932,6 @@ function onDChange(t,v){const r=portfolioRows.find(r=>r.ticker===t);if(!r)return
 function onSChange(t,v){const r=portfolioRows.find(r=>r.ticker===t);if(!r)return;r.shares=Math.max(0,parseFloat(v)||0);delete r.dollars;syncWeightsFromShares();updateShareSummary();}
 function onCashChange(v){PORT_CASH=Math.max(0,parseFloat(v)||0);try{localStorage.setItem(PORT_CASH_KEY,String(PORT_CASH));}catch(e){}updateShareSummary();}
 function syncPortModeUI(){
-  const sh=PORT_MODE==='shares';
-  document.getElementById('pm-w')?.classList.toggle('on',!sh);document.getElementById('pm-s')?.classList.toggle('on',sh&&PORT_IN!=='dollars');document.getElementById('pm-d')?.classList.toggle('on',sh&&PORT_IN==='dollars');
-  const a=document.getElementById('w-sum-shares'),b=document.getElementById('w-sum-weights');if(a)a.style.display=sh?'':'none';if(b)b.style.display=sh?'none':'';
-  const c=document.getElementById('p-cash');if(c&&document.activeElement!==c)c.value=PORT_CASH||'';
   const ia=document.getElementById('inv-amt');if(ia&&document.activeElement!==ia)ia.value=INV_AMT||'';
 }
 function setPortMode(m){
@@ -15378,7 +15465,7 @@ function subSource(){
 }
 function renderSubPf(){
   const el=document.getElementById('sub-pf');if(!el)return;const cur=el.value,l=loadPFs();
-  el.innerHTML='<option value="">Current holdings (Step 2)</option>'+l.map(p=>`<option value="${escH(p.name)}">${escH(p.name)}</option>`).join('');
+  el.innerHTML='<option value="">Current holdings</option>'+l.map(p=>`<option value="${escH(p.name)}">${escH(p.name)}</option>`).join('');
   if([...el.options].some(o=>o.value===cur))el.value=cur;
   const em=document.getElementById('sub-email');if(em&&!em.value&&typeof USER!=='undefined'&&USER&&USER.email)em.value=USER.email;
   subPfChanged();
@@ -15391,7 +15478,7 @@ async function subscribeReports(){
   const msg=document.getElementById('sub-msg'),btn=document.getElementById('sub-btn'),show=(t,bad)=>{msg.textContent=t;msg.style.color=bad?'var(--red)':'var(--green)';};
   const email=document.getElementById('sub-email').value.trim(),frequency=document.getElementById('sub-freq').value,s=subSource(),holdings=subHoldings(s.rows);
   const benchmark=['SPY','QQQ','IWM'].includes(s.bench)?s.bench:'SPY';
-  if(!holdings.length)return show(s.label==='Current holdings'?'Add holdings in Step 2 first, or pick a saved portfolio.':'That portfolio has no holdings with weights.',1);
+  if(!holdings.length)return show(s.label==='Current holdings'?'Add holdings first, or pick a saved portfolio.':'That portfolio has no holdings with weights.',1);
   if(holdings.length>SUB_MAX)return show(`Email updates support up to ${SUB_MAX} holdings; this portfolio has ${holdings.length}.`,1);
   if(!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(email))return show('Enter a valid email address.',1);
   btn.disabled=true;msg.style.color='var(--text3)';msg.textContent='Sending…';
@@ -15402,7 +15489,7 @@ async function subscribeReports(){
 }
 function openReports(){
   showApp();switchTab('portfolio');renderSubPf();
-  setTimeout(()=>{const c=document.getElementById('email-updates');if(!c)return;c.scrollIntoView({behavior:'smooth',block:'center'});const e=document.getElementById('sub-email');if(e&&!e.value)e.focus({preventScroll:true});},120);
+  setTimeout(()=>{const c=document.getElementById('email-updates');if(!c)return;c.open=true;c.scrollIntoView({behavior:'smooth',block:'center'});const e=document.getElementById('sub-email');if(e&&!e.value)e.focus({preventScroll:true});},120);
 }
 // links in report emails open that portfolio: ?p=AAPL:25,MSFT:75&b=SPY
 function loadPortfolioFromLink(){
@@ -15411,7 +15498,7 @@ function loadPortfolioFromLink(){
     if(!rows.length)return;portfolioRows=rows;savePort();setPortMode('weights');
     const b=q.get('b');if(['SPY','QQQ','IWM'].includes(b))document.getElementById('p-bench').value=b;
     const m=document.getElementById('p-model');if(m)m.value='ff5mom';
-    showApp();switchTab('portfolio');toast('Loaded the portfolio from your email. Click "Analyze current weights" for the full analysis.');
+    showApp();switchTab('portfolio');toast('Loaded the portfolio from your email. Click "Analyze portfolio" for the full analysis.');
     history.replaceState(null,'',location.pathname);}catch(e){console.warn(e);}
 }
 document.addEventListener('DOMContentLoaded',()=>setTimeout(loadPortfolioFromLink,60));
@@ -15429,7 +15516,7 @@ function saveNamedPortfolio(){
   // clean slate for the next portfolio (the saved one is in the dropdown)
   portfolioRows=[];savePort();renderWeightRows();updateWeightBar();
   document.getElementById('pf-select').value='';document.getElementById('pf-del').style.display='none';
-  document.getElementById('p-output').innerHTML='<div class="empty">Start on the left<br><div class="small">Enter an amount · Add stocks · Analyze</div></div>';
+  document.getElementById('p-output').innerHTML='';
   window.LAST_PORT=null;
   toast(USER?`✓ Saved "${name}" to your account`:`✓ Saved "${name}" in this browser. Sign in to keep it on every device.`);
 }
@@ -16180,14 +16267,14 @@ function bmpFactors(){
   const last=ds.slice(-12),rf=last.reduce((s,d)=>s+ff[d].rf,0)/last.length*12;
   return CACHE.bmpF={lam,raw,Om,rf,from:ds[0],to:ds[ds.length-1]};
 }
-// ── Invest an amount: Step 1 weights → share counts at the latest close ─────
+// ── Invest an amount: weights → share counts at the latest close ─────
 async function runSizing(){
   const rows=portfolioRows.filter(r=>+r.weight>0),tot=rows.reduce((s,r)=>s+(+r.weight),0);
-  if(!rows.length){toast(PORT_MODE==='shares'?'Enter your shares in Step 2 first':'Add stocks and weights in Step 2 first');return;}
+  if(!rows.length){toast(PORT_MODE==='shares'?'Enter your shares first':'Add stocks and weights first');return;}
   if(tot>100.5){toast(`Weights add to ${tot.toFixed(1)}%. Bring them to 100% or less.`);return;}
   if(LIVE||!getApiKey()){openKeyPage(LIVE?LIVE_MORE:'Add your Twelve Data key to get prices. You only need to do this once.');return;}
   const amt=PORT_MODE==='shares'?bmpDefaultAmt():INV_AMT;
-  if(!amt){toast('Enter how much you are investing in Step 1');document.getElementById('inv-amt')?.focus();return;}
+  if(!amt){toast('Enter an amount to invest');document.getElementById('inv-amt')?.focus();return;}
   window.LAST_BUILD={assets:rows.map(r=>({ticker:r.ticker,name:r.name,kind:'risky'})),w:rows.map(r=>+r.weight/100)};
   document.getElementById('p-output').innerHTML=`<div class="card" id="bmp-order"><div class="card-title">Invest an amount</div>
     <p class="bmp-ps" style="margin:-2px 0 12px">How many shares of each to buy at the latest closing prices, and how much cash is left over.</p>
@@ -16233,8 +16320,8 @@ function renderOrder(){
     ${ord.map(i=>{const it=items[i];return`<tr${sh[i]===0&&!cs[it.a.ticker]?' style="opacity:.55"':''}><td><b style="color:var(--accent)">${it.a.ticker}</b></td><td>${pct(it.w,1)}</td><td>${it.p?usd(it.p):'—'}</td><td><b>${shFmt(sh[i])}</b></td><td>${usd(cost[i])}</td><td>${pct(cost[i]/amt,1)}</td>${hasCur?`<td>${shFmt(cs[it.a.ticker]||0)}</td><td>${trade(i)}</td>`:''}</tr>`;}).join('')}
     <tr><td><b>Cash</b></td><td>—</td><td>—</td><td>—</td><td>${usd(left)}</td><td>${pct(left/amt,1)}</td>${hasCur?'<td></td><td></td>':''}</tr></table></div>
     <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px">
-      <div class="bmp-fine" style="margin:0;flex:1;min-width:220px">End-of-day closing prices${asOf?` from ${escH(asOf)}`:''}; what you pay at the open will differ. Whole shares only: each target is rounded down, then leftover cash buys extra shares of whatever is furthest below target.${hasCur?' Trades compare against the shares in Step 2.':''}</div>
-      <button class="ghost-btn" onclick="bmpUseShares()">Use these shares in Step 2</button></div>`;
+      <div class="bmp-fine" style="margin:0;flex:1;min-width:220px">End-of-day closing prices${asOf?` from ${escH(asOf)}`:''}; what you pay at the open will differ. Whole shares only: each target is rounded down, then leftover cash buys extra shares of whatever is furthest below target.${hasCur?' Trades compare against your current shares.':''}</div>
+      <button class="ghost-btn" onclick="bmpUseShares()">Use these shares</button></div>`;
 }
 function bmpUseShares(){
   const B=window.LAST_BUILD;if(!B||!B.order)return;const{items,sh,left}=B.order,keep=new Map(portfolioRows.map(r=>[r.ticker,r]));
@@ -16243,7 +16330,7 @@ function bmpUseShares(){
   PORT_MODE='shares';PORT_IN='shares';try{localStorage.setItem(PORT_MODE_KEY,'shares');localStorage.setItem(PORT_IN_KEY,'shares');}catch(e){}
   syncWeightsFromShares();renderWeightRows();updateWeightBar();
   document.getElementById('weight-rows')?.scrollIntoView({behavior:'smooth',block:'center'});
-  toast('Shares and leftover cash copied to Step 1. Save them as a portfolio to keep them.');
+  toast('Shares copied to your holdings. Save them as a portfolio to keep them.');
 }
 async function runComparison(){
   const model=document.getElementById('c-model').value,outputsize=parseInt(document.getElementById('c-period').value),freq=document.getElementById('c-freq').value;
